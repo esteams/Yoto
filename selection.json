@@ -1,0 +1,183 @@
+{
+  "feed": "https://radiofrance-podcast.net/podcast09/podcast_d555ed4e-dbe5-4908-912e-b3169f9ceede.xml",
+  "stories": [
+    {
+      "title": "Jean et Jeannette, les deux menhirs du Manémeur",
+      "core": "jeanetjeannettelesdeuxmenhirsdumanemeur",
+      "guid": "ca4f4655-e8eb-459a-9819-45638895a65b",
+      "file": "01 - Jean et Jeannette, les deux menhirs du Manémeur.m4a"
+    },
+    {
+      "title": "Le Flamant rose qui rêvait de devenir bleu",
+      "core": "flamantrosequirevaitdedevenirbleu",
+      "guid": "0a54225e-b8c2-49c3-b1a6-c176231623af",
+      "file": "02 - Le Flamant rose qui rêvait de devenir bleu.m4a"
+    },
+    {
+      "title": "Gaby et la sorcière de la cantine",
+      "core": "gabyetlasorcieredelacantine",
+      "guid": "1f9b0b02-ded5-4a12-809a-c88e86fa04d9",
+      "file": "03 - Gaby et la sorcière de la cantine.m4a"
+    },
+    {
+      "title": "\"La mouche qui cherchait l'amour\", par Éric Metzger",
+      "core": "mouchequicherchaitlamour",
+      "guid": "826ace20-2659-4968-a3f3-4d4e91d43236",
+      "file": "04 - La mouche qui cherchait l'amour, par Éric Metzger.m4a"
+    },
+    {
+      "title": "\"Hoshi le petit kitsuné a perdu sa lumière\", par Line Papin",
+      "core": "hoshilepetitkitsuneaperdusalumiere",
+      "guid": "95a33b4e-0c98-4e2e-b03c-5b00b0df87b5",
+      "file": "05 - Hoshi le petit kitsuné a perdu sa lumière, par Line Papin.m4a"
+    },
+    {
+      "title": "\"Paulette et Colette les deux ponettes\", par Ismaël Jude",
+      "core": "pauletteetcolettelesdeuxponettes",
+      "guid": "3ba02fac-eb68-460b-a8e4-16449e9a521b",
+      "file": "06 - Paulette et Colette les deux ponettes, par Ismaël Jude.m4a"
+    },
+    {
+      "title": "\"Nono et le génie bleu\", par Nina Leger",
+      "core": "nonoetlegeniebleu",
+      "guid": "10b90075-7d77-43f0-badb-1cb03064d38c",
+      "file": "07 - Nono et le génie bleu, par Nina Leger.m4a"
+    },
+    {
+      "title": "\"Sienna et les trois anguilles\", par Sigolène Vinson",
+      "core": "siennaetlestroisanguilles",
+      "guid": "4c6733f7-dcab-483e-97b8-6098abd6dbda",
+      "file": "08 - Sienna et les trois anguilles, par Sigolène Vinson.m4a"
+    },
+    {
+      "title": "“Les Salsifis” par Johann Zarca",
+      "core": "salsifis",
+      "guid": "2fb3c587-9aa5-41e0-be25-0bf882e85984",
+      "file": "09 - Les Salsifis par Johann Zarca.m4a"
+    },
+    {
+      "title": "\"Les Trois Mouchequetaires\" par Marine Baousson et Marie Misset",
+      "core": "troismouchequetaires",
+      "guid": "f559a3ca-2fe1-4c3a-898d-d14e27725893",
+      "file": "10 - Les Trois Mouchequetaires par Marine Baousson et Marie Misset.m4a"
+    },
+    {
+      "title": "\"La Pirate de l'espace\" par Anne Schmauch",
+      "core": "piratedelespace",
+      "guid": "1b0dad5e-55f0-4d3d-aea3-9c9d349462b9",
+      "file": "11 - La Pirate de l'espace par Anne Schmauch.m4a"
+    },
+    {
+      "title": "Petit Oli : \"L’abominable petit Ange\" par Alice Butaud",
+      "core": "abominablepetitange",
+      "guid": "4015bab8-cb72-49a2-b775-a8a3781fc540-NET_MFI_31ED5FAE-AFD7-4A3B-8DCB-9953006E5B22",
+      "file": "12 - Petit Oli L’abominable petit Ange par Alice Butaud.m4a"
+    },
+    {
+      "title": "Petit Oli : \"Le trésor du temple interdit\" par Julien Perrin",
+      "core": "tresordutempleinterdit",
+      "guid": "1d620db7-48c5-446e-a265-96b59ef709ec-NET_MFI_965DB296-3F48-45D4-BE0D-7FEB300A7102",
+      "file": "13 - Petit Oli Le trésor du temple interdit par Julien Perrin.m4a"
+    },
+    {
+      "title": "Petit Oli : \"Les Nénuphars\" par Maylis Daufresne",
+      "core": "nenuphars",
+      "guid": "ca16f349-e78d-4755-a931-0642d72d59b3-NET_MFI_DAD391DD-AC3A-4FCF-8A4E-458F316AAA38",
+      "file": "14 - Petit Oli Les Nénuphars par Maylis Daufresne.m4a"
+    },
+    {
+      "title": "Petit Oli : \"Zbou, la fille de Cro-Magnon\" par Cécilia Dorai",
+      "core": "zboulafilledecromagnon",
+      "guid": "a47809c1-66ee-413d-a5e9-be0686ac8c45-NET_MFI_EF99F478-85F2-4330-BC79-8FB8BDD0B87D",
+      "file": "15 - Petit Oli Zbou, la fille de Cro-Magnon par Cécilia Dorai.m4a"
+    },
+    {
+      "title": "Petit Oli : \"L’aventure de Leslie More\" par Arnaud Alméras",
+      "core": "aventuredelesliemore",
+      "guid": "e2768777-d555-4282-a3b8-9deddc54b713-NET_MFI_9BF89FB6-F7B3-448C-A8DF-973652E414A7",
+      "file": "16 - Petit Oli L’aventure de Leslie More par Arnaud Alméras.m4a"
+    },
+    {
+      "title": "\"Le Tunnel secret de Crabinette\", par Colombe Schneck",
+      "core": "tunnelsecretdecrabinette",
+      "guid": "66764586-d5ad-4282-9e77-47f7ad35865c-NET_MFI_8C32F0B4-FEEE-42D1-BA75-086363617574",
+      "file": "17 - Le Tunnel secret de Crabinette, par Colombe Schneck.m4a"
+    },
+    {
+      "title": "\"Zamuel 1er, petit prince de Zyntarie\" par Emmanuel Ruben",
+      "core": "zamuel1erpetitprincedezyntarie",
+      "guid": "3e77ec3c-ff4d-4cb5-8398-a0177208a286-NET_MFI_C72E1F69-0DEB-4CB3-84B9-CEC67143E1F2",
+      "file": "18 - Zamuel 1er, petit prince de Zyntarie par Emmanuel Ruben.m4a"
+    },
+    {
+      "title": "Oli - Des histoires à dormir debout : \"Yippiye et le prout magique\", par Mai Lan Chapiron",
+      "core": "yippiyeetleproutmagique",
+      "guid": "c9e2a061-d6b1-4d81-b1d9-e5ed23fd7ac2-NET_MFI_F8DA6768-C34D-4EE8-B916-77DCC30E24BC",
+      "file": "19 - Oli - Des histoires à dormir debout Yippiye et le prout magique, par Mai Lan Chapiron.m4a"
+    },
+    {
+      "title": "\"Armand le flamant\", par Jessé",
+      "core": "armandleflamant",
+      "guid": "abb000d7-7747-417b-be7a-e47ab68405e8-NET_MFI_2E70761B-E86A-46CA-BDFD-5DFA3E950C52",
+      "file": "20 - Armand le flamant, par Jessé.m4a"
+    },
+    {
+      "title": "\"L'Eden des doudous\", par Nicolas Fargues",
+      "core": "edendesdoudous",
+      "guid": "52827380-937c-41a2-8fb2-619eaa5b5f79-NET_MFI_9E232D7C-0E33-4C2B-A1EA-6A15B0E6EBD3",
+      "file": "21 - L'Eden des doudous, par Nicolas Fargues.m4a"
+    },
+    {
+      "title": "Petit Oli : \"Capitaine prisonnier de la mer\", de Clémentine Beauvais",
+      "core": "capitaineprisonnierdelamer",
+      "guid": "7441e2e2-d0b1-4fec-a22e-e00809e49ae8-NET_MFI_6F479164-46BF-44C9-B3C3-2C465BA43DB6",
+      "file": "22 - Petit Oli Capitaine prisonnier de la mer, de Clémentine Beauvais.m4a"
+    },
+    {
+      "title": "\"Bronchite\", d'Aude Walker",
+      "core": "bronchite",
+      "guid": "c95bfb5e-b329-4e84-9e33-15ae7043b9e5-NET_MFI_B53699FA-C51F-4982-94BB-934788F5F891",
+      "file": "23 - Bronchite, d'Aude Walker.m4a"
+    },
+    {
+      "title": "\"Gaucho sans cheval\" de Thibault de Montaigu",
+      "core": "gauchosanscheval",
+      "guid": "56a382fa-26c2-49d0-9b6e-d268909dbba6-NET_MFI_61355E1E-CFDA-47F6-917B-94E57D6B0738",
+      "file": "24 - Gaucho sans cheval de Thibault de Montaigu.m4a"
+    },
+    {
+      "title": "\"Zoé et les chaussures magiques\", de Sophie Astrabie",
+      "core": "zoeetleschaussuresmagiques",
+      "guid": "5d9ee1f2-f2b1-49cd-b5ed-f10e6d6b3d64-NET_MFI_0E37BD20-B387-48A0-B686-4D92B00B5223",
+      "file": "25 - Zoé et les chaussures magiques, de Sophie Astrabie.m4a"
+    },
+    {
+      "title": "Petit Oli : “Hector le castor” de Marine Léonardi",
+      "core": "hectorlecastor",
+      "guid": "fda68ee3-3366-4e1a-a407-3844e136bfec-NET_MFI_2A9B3CC1-83EB-45C8-BA74-FF7C291073B8",
+      "file": "26 - Petit Oli Hector le castor de Marine Léonardi.m4a"
+    },
+    {
+      "title": "Petit Oli : “Zaza et ses chats” de Grégory Le Floch",
+      "core": "zazaetseschats",
+      "guid": "d36aab95-fe35-48a2-b87a-773804a4745e-NET_MFI_E55F341B-9B9E-4AFD-8290-1B640377A1F2",
+      "file": "27 - Petit Oli Zaza et ses chats de Grégory Le Floch.m4a"
+    },
+    {
+      "title": "OLI en concert : \"Dans le pays des Bleu-Vert et des Bleu-Turquoise\" de Marie Modiano",
+      "core": "danslepaysdesbleuvertetdesbleuturquoise",
+      "guid": "75b339de-8cd3-4072-93cc-6c4baab0d5d9-NET_MFI_A76DD5AD-B3B2-4A1A-9473-CCC151D0EDF8",
+      "file": "28 - OLI en concert Dans le pays des Bleu-Vert et des Bleu-Turquoise de Marie Modiano.m4a"
+    },
+    {
+      "title": "“De la véritable histoire de Pataugas, le serpent rêveur” François Beaune",
+      "core": "delaveritablehistoiredepataugasleserpentreveur",
+      "guid": "685acad6-c3e6-49f5-be49-5f6fe21dd363-NET_MFI_CAFA3541-ADD8-46D3-8A78-BC88606AF26C",
+      "file": "29 - De la véritable histoire de Pataugas, le serpent rêveur François Beaune.m4a"
+    }
+  ],
+  "excluded_cores": [
+    "toutouneetconstantin",
+    "toutouneetconstantinetlagrossedame"
+  ]
+}
